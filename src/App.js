@@ -1,24 +1,26 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
+import Sidebar from './components/Sidebar'
+import Navbar from './components/Navbar'
+import FilterBar from './components/FilterBar'
+import BoxStatus from './components/BoxStatus'
+import DataContext from './context/DataContext';
 import './App.css';
 
 function App() {
+  const [activeCategory, setActiveCategory] = useState("Mobile");
+  const [filter, setFilter] = useState("All");
+  const [searchTerm, setSearchTerm] = useState("");
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <DataContext.Provider value={{ activeCategory, setActiveCategory, filter, setFilter, searchTerm, setSearchTerm }}>
+      <div className="App-container">
+        <Sidebar />
+        <div className="App-card">
+          <Navbar />
+          <FilterBar />
+          <BoxStatus/>
+        </div>
+      </div>
+    </DataContext.Provider>
   );
 }
 

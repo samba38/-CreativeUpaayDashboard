@@ -1,0 +1,179 @@
+
+.filter-container{
+    padding: 20px;
+    
+}
+
+.mobile-app-container{
+    display: flex;
+    justify-content: space-between;
+}
+.modile-app-card{
+    height: 56px;
+    width: 344px;
+    top: 263px;
+    left: 379px;
+    display: flex;
+    align-items: center;
+}
+
+.mobile-app-heading{
+    color: #0D062D;
+    font-style: Inter;
+    font-size: 46px;
+    font-weight: 600;
+}
+
+.mobile-app-img{
+    width: 30px;
+    height: 30px;
+    margin: 3px;
+}
+
+.mobile-app-card2{
+  width: 237px;
+  height: 38px;
+  top: 272px;
+  left: 1235px;
+  display: flex;
+  align-items: center;
+}
+
+.add-button{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    margin: 3px;
+}
+
+.add-img{
+    width: 18px;
+    height: 18px;
+}
+
+.mobile-invite{
+    color: #5030E5;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 3px;
+}
+
+.mobile-invite-img{
+    width: 158px;
+    height: 38px;
+    top: 272px;
+    left: 1314px;
+    margin: 3px;
+}
+
+.filter-card{
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+.filter-drop-downs{
+     height: 40px;
+    width: 256px;
+    top: 359px;
+    left: 379px;
+    display: flex;
+}
+
+.filter-select-container{
+   width: 122px;
+    height: 20px;
+    top: 359px;
+    left: 379px;
+    border: 1px solid #787486;
+    background-color: transparent;
+    padding: 10px;
+    display: flex;
+    margin: 5px;
+    margin-top: 40px;
+}
+
+.filter-select-input{
+    background-color: transparent;
+    outline: none;
+    border: none;
+}
+
+.filter-options{
+    color: #787486;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.filter-select-img{
+    width: 16px;
+    height: 16px;
+    top: 371px;
+    left: 394px;
+}
+
+.filter-calender-container{
+    width: 122px;
+    height: 20px;
+    top: 359px;
+    left: 379px;
+    border: 1px solid #787486;
+    background-color: transparent;
+    padding: 10px;
+    display: flex;
+    margin: 5px;
+    margin-top: 40px;
+}
+
+.filter-calender-img{
+    width: 16px;
+    height: 16px;
+    top: 371px;
+    left: 394px;
+}
+
+.filter-share-card{
+    width: 220px;
+    height: 40px;
+    top: 359px;
+    left: 1252px;
+    display: flex;
+    margin-top: 30px;
+}
+
+.filter-share-btn{
+    width: 97px;
+    height: 40px;
+    background-color: transparent;
+    border: 1px solid #787486;
+    border-radius: 10px;
+    color: #787486;
+    font-size: 13px;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.filter-share-img{
+    width: 16px;
+    height: 16px;
+    margin: 5px;
+    
+}
+
+.filter-group-img{
+    width: 30px;
+    height: 30px;
+    top: 359px;
+    margin: 5px;
+    align-self: center;
+}
+
+.filter-group-img2{
+    width: 21px;
+    height: 21px;
+    margin: 5px;
+    align-self: center;
+}

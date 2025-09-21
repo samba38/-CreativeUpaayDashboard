@@ -1,0 +1,201 @@
+
+.sidebar-container{
+    background-color: transparent;
+    height: 911px;
+    width: 230px;
+    top: 134px;
+    left: 330.5px;
+    border: 1px solid #DBDBDB;
+    padding:20px;
+    
+    
+}
+
+.sidebar-project-card1{
+    display: flex;
+    margin: 15px;
+    
+}
+
+.sidebar-logo{
+    width: 24px;
+    height: 24px;
+    top: 166px;
+    left: 102px;
+    margin: 5px;
+}
+
+.sidebar-project-heading{
+    color: #0D062D;
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 5px;
+}
+.sidebar-project-card2{
+    display: flex;
+    margin: 15px;
+    justify-content: space-between;
+}
+
+
+.horzintal-line-sidebar{
+    border: 1px solid #DBDBDB;
+}
+
+.sidebar-nav-items{
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-nav-items-list{
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    list-style-type: none;
+}
+
+.sidebar-nav-items-img{
+    height: 24px;
+    width: 24px;
+    top: 253px;
+    left: 102px;
+    align-self: center;
+    margin: 3px;
+}
+
+.sidebar-nav-items-heading{
+    color:#787486;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 3px;
+}
+
+.sidebar-project-card{
+    display: flex;
+}
+
+.sidebar-project-heading{
+    color: #787486;
+    font-family: Inter;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sidebar-project-add-btn{
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+.sidebar-project-add-img{
+    height: 16px;
+    width: 16px;
+    top: 536px;
+    left: 289px;
+}
+
+.sidebar-project-items-unorder1{
+    height: 39px;
+    width: 225px;
+    background-color: #5030E514;
+    padding: 3px;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+.sidebar-project-items-unorder2{
+    color: #f59e0b;
+}
+.sidebar-project-items-unorder3{
+    color: #E4CCFD;
+}
+.sidebar-project-items-unorder4{
+    color: #76A5EA;
+}
+
+.sidebar-project-items-list{
+    padding: 5px;
+}
+
+.dot-circle{
+  display: inline-block; 
+  width: 5px;
+  height: 5px;
+  background-color: #7AC555; 
+  border-radius: 50%; 
+  align-self: center;
+}
+.sidebar-project-items-list1{
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.sidebar-project-items-dots{
+    color: #0D062D;
+    font-size: 16px;
+    text-align: left;
+}
+
+.sidebar-project-items-list-heading1{
+    color: #0D062D;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sidebar-project-items-list-heading2{
+    color:#787486;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sidebar-quotes-card{
+    background-image: url('https://res.cloudinary.com/dqpacvvei/image/upload/v1758380488/Union_dg3e7b.png');
+    height: 233px;
+    width: 206px;
+    margin: 8px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+}
+
+.sidebar-quotes-lam-img{
+    width: 24px;
+    height: 24px;
+    
+}
+
+.sidebar-quotes-heading{
+    color: #000000;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.sidebar-quotes-paragraph{
+    color: #787486;
+    font-family: Inter;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.sidebar-quotes-btn{
+    background-color: #FFFFFF;
+    height: 40px;
+    width: 166px;
+    border-radius: 4px;
+    color: #000000;
+    font-size: 14px;
+    border-width: 0px;
+}
+
+.actives-btn{
+    background-color: transparent;
+    outline: none;
+    border: none;
+}

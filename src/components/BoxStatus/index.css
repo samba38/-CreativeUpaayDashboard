@@ -1,0 +1,165 @@
+
+.status-container{
+    display: flex;
+}
+.todo-container{
+    width: 354px;
+    height: 625px;
+    top: 441px;
+    left: 379px;
+    background-color: #F5F5F5;
+    padding: 10px;
+    margin-right: 20px;
+}
+
+.todo-card{
+    display: flex;
+    justify-content: space-between;
+}
+
+.todo-sider{
+    display: flex;
+    align-items: center;
+}
+
+.dot1{
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background-color: #5030E5;
+  margin: 5px;
+}
+
+.todo-heading{
+    color: #0D062D;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.todo-count{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: #625F6D;
+    background-color:gray;
+    text-align: center;
+    margin: 5px;
+}
+
+.add-square-todo{
+    width: 24px;
+    height: 24px;
+    margin-top: 10px;
+}
+
+.horzo-todo{
+    border: 1px solid #5030E5;
+}
+
+.unorder-todo-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-container{
+    width: 354px;
+    height: 625px;
+    top: 441px;
+    left: 379px;
+    background-color: #F5F5F5;
+    padding: 10px;
+    margin-right: 20px;
+}
+
+.progress-card{
+    display: flex;
+    justify-content: space-between;
+}
+
+.progress-sider{
+     display: flex;
+    align-items: center;
+}
+
+.dot2{
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background-color: #FFA500;
+  margin: 5px;  
+}
+
+.progress-heading{
+    color: #0D062D;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.progress-count{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: #625F6D;
+    background-color:gray;
+    text-align: center;
+    margin: 5px;
+}
+.horzo-todo2{
+     border: 1px solid #FFA500;
+}
+
+.done-container{
+    width: 354px;
+    height: 625px;
+    top: 441px;
+    left: 379px;
+    background-color: #F5F5F5;
+    padding: 10px;
+    margin-right: 20px;
+}
+
+.done-card{
+    display: flex;
+    justify-content: space-between;
+}
+
+.done-sider{
+     display: flex;
+    align-items: center;
+}
+
+.dot3{
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background-color: #76A5EA;
+  margin: 5px;
+}
+
+.done-heading{
+     color: #0D062D;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.done-count{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: #625F6D;
+    background-color:gray;
+    text-align: center;
+    margin: 5px;
+}
+
+.horzo-todo3{
+    border: 1px solid #8BC48A;
+}
