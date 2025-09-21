@@ -2,13 +2,13 @@ import { useContext } from "react";
 import DataContext from "../../context/DataContext";
 import './index.css'
 const FilterBar=()=>{
-  const { filter, setFilter } = useContext(DataContext);
+  const { filter, setFilter, activeCategory } = useContext(DataContext);
   return (
     <>
      <div className='filter-container'>
        <div className='mobile-app-container'>
         <div className='modile-app-card'>
-           <h1 className='mobile-app-heading'>Mobile App</h1>
+           <h1 className='mobile-app-heading'>{activeCategory} App</h1>
            <img 
            src='https://res.cloudinary.com/dqpacvvei/image/upload/v1758421985/arrow-square-up_kkaovx.png'
            alt='arrow'

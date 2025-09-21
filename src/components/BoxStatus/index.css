@@ -10,6 +10,8 @@
     background-color: #F5F5F5;
     padding: 10px;
     margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 10px;
 }
 
 .todo-card{
@@ -73,6 +75,7 @@
     background-color: #F5F5F5;
     padding: 10px;
     margin-right: 20px;
+    border-radius: 10px;
 }
 
 .progress-card{
@@ -122,6 +125,7 @@
     background-color: #F5F5F5;
     padding: 10px;
     margin-right: 20px;
+    border-radius: 10px;
 }
 
 .done-card{

@@ -1,7 +1,7 @@
 
 .filter-container{
     padding: 20px;
-    
+    margin-top: 25px;
 }
 
 .mobile-app-container{
@@ -20,7 +20,7 @@
 .mobile-app-heading{
     color: #0D062D;
     font-style: Inter;
-    font-size: 46px;
+    font-size: 40px;
     font-weight: 600;
 }
 
